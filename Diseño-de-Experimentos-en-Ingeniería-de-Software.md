@@ -7,3 +7,7 @@ Creación de milestones e issues
 Definición del .gitignore
 Creación y configuración básica y registro en repositorio
 Asignación de responsables e issues correpsondientes
+
+Título 1 | Título 2
+-|-
+Hola | mundo
