@@ -1,4 +1,4 @@
-# Movimiento de las articulaciones del brazo robótico:
+## Movimiento de las articulaciones del brazo robótico:
 Un usuario puede seleccionar un bloque (del 0 al 5), conformado por articulaciones del modelo 3D del robot haciendo click en uno de los botones y realizar una serie de movimientos haciendo uso de las teclas left y right del teclado.
 
 Condición de entrada | Tipo | Clase Equivalencia | Clase Equivalencia No Válida |
