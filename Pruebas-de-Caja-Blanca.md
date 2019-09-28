@@ -1,4 +1,4 @@
-La primera prueba de caja blanca se realizó sobre la función de rotar las articulaciones articulación.
+La primera prueba de caja blanca se realizó sobre la función de rotar las articulaciones.
 La función corresponde a:
 ```javascript
 if(e.keyCode==37){
