@@ -3,7 +3,7 @@ Un usuario puede seleccionar un bloque (del 0 al 5), conformado por articulacion
 
 Condición de entrada | Tipo | Clase Equivalencia | Clase Equivalencia No Válida |
 -|-|-|-|
-Botón Bloque X | Lógica | 1: Click en botón "Bloque X" | 2: Click en un botón que no sea "Bloque X"
+Botón Bloque X | Lógica | 1: Click en botón "Bloque X" | 2: No hacer click en el botón "Bloque X"
 Tecla izquierda | Lógica | 3: keyCode 37 | 4: keyCode != 37 
 Tecla derecha | Lógica | 5: keyCode 39 | 6: keyCode != 39
 
